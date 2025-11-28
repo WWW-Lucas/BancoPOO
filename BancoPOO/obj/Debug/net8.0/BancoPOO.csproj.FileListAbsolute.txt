@@ -1,0 +1,14 @@
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\BancoPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\BancoPOO.AssemblyInfoInputs.cache
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\BancoPOO.AssemblyInfo.cs
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\BancoPOO.csproj.CoreCompileInputs.cache
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\bin\Debug\net8.0\BancoPOO.exe
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\bin\Debug\net8.0\BancoPOO.deps.json
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\bin\Debug\net8.0\BancoPOO.runtimeconfig.json
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\bin\Debug\net8.0\BancoPOO.dll
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\bin\Debug\net8.0\BancoPOO.pdb
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\BancoPOO.dll
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\refint\BancoPOO.dll
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\BancoPOO.pdb
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\BancoPOO.genruntimeconfig.cache
+C:\Users\lucas\Documents\aulaCSharp\BancoPOO\BancoPOO\obj\Debug\net8.0\ref\BancoPOO.dll
